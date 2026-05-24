@@ -4,6 +4,53 @@ import { FaGithub } from "react-icons/fa";
 const projectData = [
   {
     id: 0,
+    title: "CivicFlow",
+    description:
+      "CivicFlow is a full-stack crowdsourced civic issue reporting platform where citizens can report local problems like potholes, garbage, and water leakage. Built with React, Node.js, MongoDB, and Socket.io, it features dual AI analysis using Gemini and Groq LLaMA to automatically assess severity, prioritize issues, and route them to the correct government department. Includes real-time updates, Cloudinary image uploads, JWT authentication, an admin dashboard with live analytics, and a public issue tracking system.",
+    image: "/images/civicflow-preview.png",
+    tags: [
+      "React",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Tailwind CSS",
+      "Vite",
+      "MERN Stack",
+      "JWT Authentication",
+      "Socket.io",
+      "Cloudinary",
+      "REST API",
+      "AI Integration",
+      "Groq AI",
+      "Google Gemini",
+    ],
+    github: "https://github.com/abhisrivastava44/civicflow",
+    webapp: "https://civicflow-psi.vercel.app/",
+  },
+
+  {
+    id: 1,
+    title: "GenAI Career Coach",
+    description:
+      "A full-stack MERN application serving as an AI-powered Career Coach. Built with MongoDB, Express, React, and Node.js, this platform leverages generative AI to provide intelligent resume parsing, personalized career guidance, and interactive mock technical interviews, helping developers and job seekers prepare effectively for their next role.",
+    image: "/images/mern-genai-career-coach-preview.png",
+    tags: [
+      "React",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Groq API (LLaMA 3.3)",
+      "Puppeteer",
+      "Resend",
+      "SCSS",
+      "JWT",
+      "Context API",
+    ],
+    github: "https://github.com/abhisrivastava44/mern-genai-career-coach",
+    webapp: "https://mern-genai-career-coach.vercel.app",
+  },
+  {
+    id: 2,
     title: "Airbnd-Booking-Engine",
     description:
       "A full-stack Airbnb clone backend powered by Node.js, Express, and MongoDB. Features secure user authentication, session management, and image uploads via Multer. Uses EJS and Tailwind CSS for dynamic server-side rendering of property listings. A complete booking architecture showcasing modern routing and scalable database modeling.",
@@ -13,7 +60,7 @@ const projectData = [
     webapp: "https://airbnb-booking-engine.onrender.com",
   },
   {
-    id: 1,
+    id: 3,
     title: "Todo FullStack Web App",
     description:
       "A full-stack Todo application built with the MERN stack (MongoDB, Express, React, Node). Features a clean, responsive UI built with Tailwind CSS, real-time state management using React Context API, and a RESTful backend for managing tasks. Easily create, filter, and delete tasks.",
